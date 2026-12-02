@@ -112,7 +112,7 @@ def choose(b,side):
  global N
  if len(TT)>200000:TT.clear()
  N=0;best=mv[0]
- for d in(2,4,6,8):
+ for d in(2,4,6,8,10):
   try:srch(b,side,d,-99999,99999,0)
   except X:break
   bm=TT.get((tuple(b),side),(0,0,0,0))[3]
